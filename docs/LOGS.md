@@ -8,7 +8,7 @@ It is also mirrored with the model resources. GitHub access does not
 require Hugging Face access or downloading the 23.91 GB checkpoint.
 
 ```bash
-git clone https://github.com/pilot-wam-2026/pilot-code.git
+git clone https://github.com/Xiang-Kai/pilot-code.git
 cd pilot-code
 python3 -m release.audit_logs
 ```
@@ -114,7 +114,4 @@ the public verifier checks recorded counts and consistency, but cannot
 independently redo those per-request hash checks without the raw streams.
 Private policy/server/supervisor logs and machine manifests are omitted.
 
-The original 340000 checkpoint, this recorded **59.75%** source evaluation,
-the manuscript's **58.3%** experiment, and the later bounded training-resume
-validation are distinct artifacts. This archive does not collapse them into
-one claimed reproduction.
+The paper reports **59.75%** (717/1200) for the step-340000 checkpoint. The later training-resume validation is a separate test.

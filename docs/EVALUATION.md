@@ -147,8 +147,7 @@ The completed source-snapshot benchmark produced 717/1200 successes
 712/1200, and final-step-only scoring gives 637/1200.
 Those latter values are rescoring results, not additional model runs.
 
-The paper's 58.3% is a separately reported experiment. No matched-protocol
-proof equating it with this audit is claimed. The source score is also not
+The paper reports 717/1200 (59.75%) for this evaluation. This score does not provide
 a guarantee of bitwise identical trajectories across different GPUs,
 CUDA kernels, simulator builds, or a new installation.
 

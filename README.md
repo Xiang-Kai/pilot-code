@@ -5,10 +5,9 @@
 Built on NVIDIA Cosmos.
 
 Code for **Motion Chain of Thought: Disentangling Motion Semantics from Visual
-Appearance for Robotic Manipulation**, an anonymous ICLR 2027 submission
-currently under review.
+Appearance for Robotic Manipulation**, accepted at ICLR 2027. [arXiv](https://arxiv.org/abs/2611.32241)
 
-[Project website](https://pilot-wam-2026.github.io/) |
+[Project website](https://xiang-kai.github.io/pilot/) |
 [Model and simulation resources](https://huggingface.co/mxk1998/WM4A) |
 [Evaluation guide](docs/EVALUATION.md) |
 [Training guide](docs/TRAINING.md) |
@@ -79,7 +78,7 @@ checkpoint compatibility. They are not alternative release names.
 ### Source Code
 
 ```bash
-git clone https://github.com/pilot-wam-2026/pilot-code.git
+git clone https://github.com/Xiang-Kai/pilot-code.git
 cd pilot-code
 python3 -m release.audit_logs  # No Torch, GPU, checkpoint or HF login needed.
 ```
@@ -179,8 +178,7 @@ scoring semantics, and troubleshooting are in
 
 | Measurement | Success | Meaning |
 |---|---:|---|
-| Manuscript RoboCasa-GR1 table | 58.3% | Reported manuscript experiment |
-| Original 340000 checkpoint, repaired-protocol source evaluation | **717/1200 = 59.75%** | 24 tasks, 50 episodes each, seeds 9000-9049, any-physical-step success |
+| RoboCasa-GR1 (paper, step 340000) | **717/1200 = 59.75%** | 24 tasks, 50 episodes each, seeds 9000-9049, any-physical-step success |
 | Same trajectories, block-end-only rescoring | 712/1200 = 59.33% | Not an independent rerun |
 
 **These measurements are not interchangeable.** The source evaluation is
@@ -244,12 +242,7 @@ the conservative single-GPU validation configuration.
   fresh-process exact resume, and export/reload were checked in the source
   environment at one rank, batch 1, workers 0, accumulation 1. This is not
   hundreds-of-thousands-step convergence or multi-rank validation.
-- **Manuscript/configuration differences are disclosed.** The archived
-  configuration of this checkpoint uses RD loss weight `0.1`; the supplied
-  manuscript appendix describes `0.01`. This release follows the artifact's
-  archived configuration and does not silently claim the recipes coincide.
-- Code anonymization does not anonymize repository ownership or existing
-  Git history. Third-party legal attribution is intentionally retained.
+- The step-340000 checkpoint uses an RD loss weight of `0.1`, as reported in the appendix.
 
 ## Repository Map
 
@@ -282,11 +275,13 @@ not assumed to share one blanket license. See
 ## Citation
 
 ```bibtex
-@unpublished{pilot2026,
-  title = {Motion Chain of Thought: Disentangling Motion Semantics from
-           Visual Appearance for Robotic Manipulation},
-  author = {{Anonymous Authors}},
+@article{ma2026motion,
+  title = {Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance for Robotic Manipulation},
+  author = {Xiangkai Ma and Xinyi Wang and Junjie Wang and Sheng Xu and Mingyang Li and Yue Ma and Han Zhang and Yuzheng Zhuang and Wenzhong Li and Zhihao Yuan},
+  journal = {arXiv preprint arXiv:2611.32241},
   year = {2026},
-  note = {ICLR 2027 submission, under review}
+  eprint = {2611.32241},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.32241}
 }
 ```

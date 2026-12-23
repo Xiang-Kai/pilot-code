@@ -168,6 +168,6 @@
     }
   ],
   "scope": "Original checkpoint; completed source-snapshot evaluation, not a fresh-machine packaging test.",
-  "manuscript_robocasa_percent": 58.3,
-  "manuscript_comparability": "Different reported experiment; do not equate the two measurements."
+  "manuscript_robocasa_percent": 59.75,
+  "manuscript_comparability": "The camera-ready paper reports this step-340000 evaluation."
 }

@@ -1,7 +1,7 @@
 # Recorded RoboCasa-GR1 Results
 
 Original 340000 checkpoint: **717/1200 = 59.75%**. This is the repaired-protocol
-source evaluation, not the manuscript's separate 58.3% experiment.
+source evaluation reported in the paper.
 
 [Logs and provenance](../docs/LOGS.md) | [Evaluation protocol](../docs/EVALUATION.md) |
 [JSON summary](robocasa_340000.json) | [Training metrics](training_metrics_340000.csv)

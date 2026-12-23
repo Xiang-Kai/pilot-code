@@ -2,7 +2,7 @@
 
 Removing first-party personal paths and optional bylines does not remove
 legally required third-party attribution. Upstream authors are not being
-presented as authors of the anonymous submission.
+presented as authors of the PILOT paper.
 
 | Component | Retained notice or scope |
 |---|---|

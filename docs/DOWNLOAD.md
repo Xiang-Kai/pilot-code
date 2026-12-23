@@ -4,8 +4,8 @@
 
 | Resource | Location | Access |
 |---|---|---|
-| Project page | https://pilot-wam-2026.github.io/ | Public |
-| Training/evaluation code and evidence | https://github.com/pilot-wam-2026/pilot-code | Public; no model download needed to inspect logs |
+| Project page | https://xiang-kai.github.io/pilot/ | Public |
+| Training/evaluation code and evidence | https://github.com/Xiang-Kai/pilot-code | Public; no model download needed to inspect logs |
 | Original 340000 weights, simulator and framework | https://huggingface.co/mxk1998/WM4A | **Private; an authorized account is required** |
 
 The resource repository ID is `mxk1998/WM4A`; PILOT is the release name.
@@ -40,7 +40,7 @@ deliberately configured its large-file tooling.
 This avoids overwriting newer GitHub documentation with a resource snapshot:
 
 ```bash
-git clone https://github.com/pilot-wam-2026/pilot-code.git
+git clone https://github.com/Xiang-Kai/pilot-code.git
 cd pilot-code
 python -m pip install huggingface_hub
 hf auth login

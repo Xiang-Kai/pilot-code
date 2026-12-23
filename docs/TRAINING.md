@@ -97,9 +97,7 @@ dataset redistribution permission, or all training demonstrations.
 | RD/future-representation-loss weight | **0.1** |
 | Gradient accumulation / clipping | 1 / 1.0 |
 
-The supplied manuscript appendix states RD weight `0.01`. The actual
-archived configuration for the selected checkpoint says `0.1`; the
-release does not silently replace one with the other.
+The archived step-340000 configuration uses an RD loss weight of `0.1`, as reported in the paper.
 
 The historical visualization requested 93 frames. The repaired artifact
 uses **5 frames and one conditioning latent frame**, matching its
